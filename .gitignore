@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+*.db
+*.sqlite3
+.DS_Store
+static/scorecard_*.pdf
+test_signup.py
